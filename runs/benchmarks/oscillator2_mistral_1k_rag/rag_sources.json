@@ -1,0 +1,35 @@
+{
+  "problem_name": "oscillator2",
+  "query": "all:nonlinear AND all:oscillator AND all:driven",
+  "cache_path": "~/.cache/llmsr/rag/oscillator2.json",
+  "passages": [
+    {
+      "paper_id": "1310.0958",
+      "title": "Effect of nonlinear dissipation on the basin boundaries of a driven two-well Modified Rayleigh-Duffing Oscillator",
+      "url": "https://arxiv.org/abs/1310.0958",
+      "text": "F ​ cos ⁡ Ω ​ t , \\displaystyle+\\lambda x^{3}=F\\cos\\Omega t, (2) where ϵ , μ , β , k 1 , k 2 , γ , λ , F \\epsilon,\\mu,\\beta,k_{1},k_{2},\\gamma,\\lambda,F and Ω \\Omega are parametrs. Physically, μ , k 2 , β \\mu,k_{2},\\beta and k 1 k_{1} represent respectively pure, unpure cubic and pure, unpure quadratic nonlinear damping coefficient terms, α \\alpha and F F are the amplitudes of the parametric and external periodic forcing, and γ \\sqrt{\\gamma} and Ω \\Omega are respectively natural and external forcing frequency. Moreover λ \\lambda characterize the intensity of the nonlinearity and ϵ \\epsilon is the nonlinear damping parametr control. The nonlinear damping term corresponds to the Modified Rayleigh oscillator, while the nonlinear restoring force corresponds to the Duffing oscillator, hence its name Modified Rayleigh-Duffing oscillator. In this section, we derive the fixed points and the phase portrait corresponding to the system Eq. ( 2 ) when it is unperturbed.",
+      "score": 0.12353545703421685
+    },
+    {
+      "paper_id": "2002.11373",
+      "title": "Bistability in the dissipative quantum systems I: Damped and driven nonlinear oscillator",
+      "url": "https://arxiv.org/abs/2002.11373",
+      "text": "[2002.11373] Bistability in the dissipative quantum systems I: Damped and driven nonlinear oscillator Bistability in the dissipative quantum systems I: Damped and driven nonlinear oscillator Andrey R. Kolovsky Affiliation: 1 Kirensky Institute of Physics, 660036 Krasnoyarsk, Russia Affiliation: Siberian Federal University, 660041 Krasnoyarsk, Russia Abstract We revisit quantum dynamics of the damped and driven nonlinear oscillator. In the classical case this system has two stationary solutions (the limit cycles) in the certain parameter region, which is the origin of the celebrated bistability phenomenon. The quantum-classical correspondence for the oscillator dynamics is discussed in details. I Introduction The damped and driven nonlinear oscillator is one of the paradigm model of classical physics which introduces and explains the phenomena of bistability and hysteresis Land76 .",
+      "score": 0.12066170021370567
+    },
+    {
+      "paper_id": "2005.06187",
+      "title": "Periodically Forced Nonlinear Oscillators With Hysteretic Damping",
+      "url": "https://arxiv.org/abs/2005.06187",
+      "text": "nificant, as we shall demonstrate, in the highly realistic case that such oscillators operate in the presence of weakly nonlinear stiffness terms. In a seminal paper [ 1 ] R. E. D. Bishop introduced a complex hysteretic damping term for linear springs, as an improvement over the usual viscous damping models in which dissipation is simply proportional to the velocity of the oscillator x ˙ ​ ( t ) \\dot{x}(t) . In Bishop’s hysteretic damping model the total (linear) force is not in phase with x ⁡ ( t ) x(t) and this accounts for dissipative effects due to hysteresis losses in the material of the spring. Thus both stiffness and damping are governed by properties of the material and are included in a single linear complex term in the equation of motion.",
+      "score": 0.10436920612670278
+    },
+    {
+      "paper_id": "1510.08919",
+      "title": "Random Perturbations of a Periodically Driven Nonlinear Oscillator: Escape from a resonance zone",
+      "url": "https://arxiv.org/abs/1510.08919",
+      "text": "[1510.08919] Random perturbations of a periodically driven nonlinear oscillator: Escape from a resonance zone Random perturbations of a periodically driven nonlinear oscillator: Escape from a resonance zone Nishanth Lingala , N. Sri Namachchivaya and Ilya Pavlyukevich Abstract. The phase space for the periodically driven nonlinear oscillator consists of many resonance zones. Let the strength of periodic excitation and the strength of the damping be indexed by a small parameter ε \\varepsilon . It is well known that, as ε → 0 \\varepsilon\\to 0 , the measure of the set of initial conditions which lead to capture in a resonance zone goes to zero. In this paper we study the effect of weak noise on the escape from a resonance zone. Key words and phrases: resonance; capture; averaging; large deviations; exit time; energy harvester 2010 Mathematics Subject Classification 34C46, 70K65, 60F10, 34C15 1.",
+      "score": 0.09271848994631016
+    }
+  ]
+}

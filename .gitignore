@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+# raw run logs: download from Zenodo (docs/DATA.md) or produced by new runs
+logs/
+*.incomplete-*
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.synctex.gz

@@ -1,0 +1,35 @@
+{
+  "problem_name": "bactgrow",
+  "query": "all:Escherichia AND all:coli AND all:growth AND all:kinetics",
+  "cache_path": "~/.cache/llmsr/rag/bactgrow.json",
+  "passages": [
+    {
+      "paper_id": "1407.3743",
+      "title": "Numerical simulation of growth of Escherichia coli in unsaturated porous media",
+      "url": "https://arxiv.org/abs/1407.3743",
+      "text": "arameters. 3.1 Substrate-limited kinetics Various mathematical models have been proposed to quantitatively describe microbial growth kinetics, see [ 31 , 32 , 33 , 34 , 35 , 36 ] . The biomass concentration under anaerobic conditions is described by a first order differential equation relating the change of the biomass concentration over time to the current biomass concentration c l , X c_{l,X} multiplied with a specific growth rate μ a ​ n ∗ \\mu_{an}^{*} d c l , X d ​ t = μ a ​ n ∗ c l , X . \\frac{\\mbox{$\\textrm{d}$}\\mbox{$c_{l,X}$}}{\\mbox{$\\textrm{d}$}t}=\\mbox{$\\mu_{an}^{*}$}\\mbox{$c_{l,X}$}. μ a ​ n ∗ \\mu_{an}^{*} is the product of a maximal specific growth rate μ m ​ a ​ x , a ​ n \\mu_{max,an} and a relative specific growth rate. μ m ​ a ​ x , a ​ n \\mu_{max,an} is a characteristic of all organisms and it is related to their ability to reproduce. It is simply defined as the increase of biomass per unit of time under optimal conditions (no limiting nutrients).",
+      "score": 0.11909043597819331
+    },
+    {
+      "paper_id": "2206.02534",
+      "title": "Scan4CFU: Low-cost, open-source bacterial colony tracking over large areas and extended incubation times",
+      "url": "https://arxiv.org/abs/2206.02534",
+      "text": "loped for identifying individual non-growing cells in bacterial cultures, there has been less attention paid to how these cells may influence growth in colonies on a solid surface. In response, we have developed a low-cost, open-source platform to perform automated image capture and image analysis of bacterial colony growth on multiple nutrient agar plates simultaneously. The descriptions of the hardware and software are included, along with details about the temperature-controlled growth chamber, high-resolution scanner, and graphical interface to extract and plot the colony lag time and growth kinetics. Experiments were conducted using a wild type strain of Escherichia coli K12 to demonstrate the feasibility and operation of our setup. By automated tracking of bacterial growth kinetics in colonies, the system holds the potential to reveal new insights into understanding the impact of microbial heterogeneity on antibiotic resistance and persistence.",
+      "score": 0.08253402722749842
+    },
+    {
+      "paper_id": "2404.16400",
+      "title": "Antibacterial size effect of ZnO nanoparticles and their role as additives in emulsion waterborne paint",
+      "url": "https://arxiv.org/abs/2404.16400",
+      "text": "m were used against the most common nosocomial bacteria strains Escherichia coli (Gram-negative), Pseudomonas aeruginosa (Gram-negative), and Staphylococcus aureus (Gram-positive). The evaluation of NPs minimal inhibitory concentration (MIC) and bactericidal concentration (MBC) revealed superior antibacterial activity in smaller NPs. The bacterial population was monitored via optical absorbance, showing reduced specific growth rate, prolonged latency period, and increased inhibition percentage with smaller NPs, indicating a substantial deceleration in the growth of microorganisms. Pseudomonas aeruginosa exhibited the smallest sensitivity to ZnO NPs, attributed to its environmental stress resistance. Furthermore, the antibacterial efficacy of paint containing 1 wt% of 22 nm ZnO NPs was assessed and displayed activity against E. coli and S. aureus.",
+      "score": 0.07799424682033479
+    },
+    {
+      "paper_id": "1407.4847",
+      "title": "Isotopic Resonance Hypothesis: Experimental Verification by Escherichia coli Growth Measurements",
+      "url": "https://arxiv.org/abs/1407.4847",
+      "text": "[1407.4847] Isotopic Resonance Hypothesis: Experimental Verification by Escherichia coli Growth Measurements Skip to main content Search Search arXiv Press Enter to search · Advanced search Physics > Biological Physics arXiv:1407.4847 (physics) [Submitted on 17 Jul 2014] Title: Isotopic Resonance Hypothesis: Experimental Verification by Escherichia coli Growth Measurements Authors: Xueshu Xie , Roman A. Zubarev View a PDF of the paper titled Isotopic Resonance Hypothesis: Experimental Verification by Escherichia coli Growth Measurements, by Xueshu Xie and Roman A. Zubarev View PDF Abstract: Isotopic composition of reactants affects the rates of chemical and biochemical reactions. As a rule, enrichment of heavy stable isotopes leads to slower reactions.",
+      "score": 0.059799057875887116
+    }
+  ]
+}

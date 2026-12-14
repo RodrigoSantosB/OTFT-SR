@@ -1,0 +1,17 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Rodrigo Batista and Yasmin Soares
+
+The following material is licensed under CC BY 4.0: data/otft/ (synthetic p-OTFT
+curves and splits), runs/ (run summaries), results/ (tables, figures, baseline
+results), paper/ (paper and supplementary material), docs/, and the raw run logs
+archived on Zenodo.
+
+You may share and adapt the material for any purpose, including commercially,
+provided that you give appropriate credit (cite the paper and this repository,
+see CITATION.cff), provide a link to the license, and indicate if changes were made.
+
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The benchmark datasets in data/benchmarks/ come from LLM-SR (Shojaee et al.) and
+keep their original terms.

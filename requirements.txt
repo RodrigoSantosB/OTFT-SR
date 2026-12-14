@@ -1,0 +1,10 @@
+# Core: LLM-SR search with an OpenAI-compatible server (llama.cpp), p-OTFT runners,
+# and the analysis scripts that rebuild the paper's tables and figures.
+# Tested with Python 3.11 and the versions below.
+numpy>=1.26
+scipy>=1.12
+pandas>=2.2
+matplotlib>=3.8
+sympy>=1.12
+requests>=2.31
+tensorboard>=2.16   # optional: TensorBoard curves of a run (llmsr/profile.py falls back without it)

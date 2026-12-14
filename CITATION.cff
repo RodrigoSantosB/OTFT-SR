@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+title: "OTFT-SR: symbolic regression via large language models for organic thin-film transistors"
+authors:
+  - family-names: Batista
+    given-names: Rodrigo
+    affiliation: "Centro de Informática, Universidade Federal de Pernambuco (UFPE)"
+  - family-names: Soares
+    given-names: Yasmin
+    affiliation: "Centro de Informática, Universidade Federal de Pernambuco (UFPE)"
+repository-code: "https://github.com/RodrigoSantosB/OTFT-SR"
+license: MIT
+date-released: 2026-12-14
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25190495"
+    description: "Raw run logs (Zenodo)"
+preferred-citation:
+  type: article
+  title: "Symbolic Regression via Large Language Models for Organic Thin-Film Transistor Modeling: An Evaluation on Synthetic Data"
+  authors:
+    - family-names: Batista
+      given-names: Rodrigo
+    - family-names: Soares
+      given-names: Yasmin
+  year: 2026
+references:
+  - type: software
+    title: "LLM-SR: Scientific Equation Discovery via Programming with Large Language Models"
+    authors:
+      - family-names: Shojaee
+        given-names: Parshin
+    url: "https://github.com/deep-symbolic-mathematics/LLM-SR"

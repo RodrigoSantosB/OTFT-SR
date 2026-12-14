@@ -1,0 +1,238 @@
+{
+  "start_time": "2026-12-11T03:01:02-03:00",
+  "end_time": "2026-12-11T05:19:13-03:00",
+  "argv": [
+    "run_synthetic_org4.py",
+    "--llm-backend",
+    "openai",
+    "--base-url",
+    "http://127.0.0.1:8080/v1",
+    "--model",
+    "qwen4-35b",
+    "--temperature",
+    "0.8",
+    "--top-p",
+    "0.9",
+    "--max-samples",
+    "1000",
+    "--seed",
+    "7",
+    "--log-directory",
+    "logs/budget1k/org4_qwen4_norag_s7"
+  ],
+  "cwd": "OTFT-SR",
+  "config": {
+    "experience_buffer": {
+      "functions_per_prompt": 2,
+      "num_islands": 10,
+      "reset_period": 14400,
+      "cluster_sampling_temperature_init": 0.1,
+      "cluster_sampling_temperature_period": 30000
+    },
+    "num_samplers": 1,
+    "num_evaluators": 1,
+    "samples_per_prompt": 4,
+    "evaluate_timeout_seconds": 30,
+    "use_api": false,
+    "api_model": "gpt-3.5-turbo",
+    "use_rag": false,
+    "problem_name": "org4_otft_synthetic",
+    "rag_log_dir": "logs/budget1k/org4_qwen4_norag_s7",
+    "rag_cache_dir": null,
+    "llm_backend": "openai",
+    "llm_base_url": "http://127.0.0.1:8080/v1",
+    "llm_model": "qwen4-35b",
+    "temperature": 0.8,
+    "top_p": 0.9,
+    "max_tokens": 512,
+    "seed": 7,
+    "disable_thinking": true
+  },
+  "host": {
+    "hostname": "rodrigo-Z590M-GAMING-X",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+    "cpu_model": "Intel(R) Core(TM) i7-10700K CPU @ 3.80GHz",
+    "cpu_count": 16,
+    "ram_gb": 30.46,
+    "gpus": [
+      {
+        "name": "NVIDIA GeForce RTX 4060",
+        "memory_total": "8188 MiB",
+        "driver_version": "595.112.07"
+      }
+    ]
+  },
+  "software": {
+    "python": "3.11.17",
+    "python_executable": ".venv/bin/python",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "sklearn": "1.9.1"
+  },
+  "repos": {
+    "LLM-SR": {
+      "path": "LLM-SR",
+      "commit": "5788c4029e85441191dd38fe946908c594749fc5",
+      "dirty": true,
+      "branch": "main"
+    },
+    "OTFT-SR": {
+      "path": "OTFT-SR",
+      "commit": "c0f9e74341729e543ad7883953800a12173b2496",
+      "dirty": true,
+      "branch": "main"
+    }
+  },
+  "llm_server": {
+    "base_url": "http://127.0.0.1:8080/v1",
+    "models": {
+      "models": [
+        {
+          "name": "qwen4-35b",
+          "model": "qwen4-35b",
+          "modified_at": "",
+          "size": "",
+          "digest": "",
+          "type": "model",
+          "description": "",
+          "tags": [
+            ""
+          ],
+          "capabilities": [
+            "completion"
+          ],
+          "parameters": "",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "",
+            "families": [
+              ""
+            ],
+            "parameter_size": "",
+            "quantization_level": ""
+          }
+        }
+      ],
+      "object": "list",
+      "data": [
+        {
+          "id": "qwen4-35b",
+          "aliases": [
+            "qwen4-35b"
+          ],
+          "tags": [],
+          "object": "model",
+          "architecture": {
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "created": 1796968862,
+          "owned_by": "llamacpp",
+          "meta": {
+            "vocab_type": 2,
+            "n_vocab": 248320,
+            "n_ctx": 8192,
+            "n_ctx_train": 1048576,
+            "n_embd": 2048,
+            "n_params": 56376690560,
+            "size": 32025533952,
+            "ftype": "IQ4_XS - 4.25 bpw"
+          }
+        }
+      ]
+    },
+    "model_path": "~/llm/models/Qwen4-35B-A3B/Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf",
+    "model_file": "Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf",
+    "model_alias": "qwen4-35b",
+    "n_ctx": 8192,
+    "total_slots": 4,
+    "build_info": "b13077-9b2d8001a",
+    "chat_template_head": "{#- Qwen4 Jinja chat template for compatibility only. Deliberate omissions:\n    - tool-result ordering is limited to text-only runs with explicit tool_call_id.\n      Media runs keep input order: HF co",
+    "server_default_params": {
+      "seed": 4294967295,
+      "temperature": 1.0,
+      "dynatemp_range": 0.0,
+      "dynatemp_exponent": 1.0,
+      "top_k": 20,
+      "top_p": 0.949999988079071,
+      "min_p": 0.0,
+      "top_n_sigma": -1.0,
+      "xtc_probability": 0.0,
+      "xtc_threshold": 0.10000000149011612,
+      "typical_p": 1.0,
+      "repeat_last_n": 64,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0,
+      "dry_multiplier": 0.0,
+      "dry_base": 1.75,
+      "dry_allowed_length": 2,
+      "dry_penalty_last_n": 64,
+      "mirostat": 0,
+      "mirostat_tau": 5.0,
+      "mirostat_eta": 0.10000000149011612,
+      "adaptive_target": -1.0,
+      "adaptive_decay": 0.8999999761581421,
+      "max_tokens": -1,
+      "n_predict": -1,
+      "n_keep": 0,
+      "n_discard": 0,
+      "ignore_eos": false,
+      "stream": false,
+      "n_probs": 0,
+      "min_keep": 0,
+      "chat_format": "Content-only",
+      "reasoning_format": "none",
+      "reasoning_in_content": false,
+      "generation_prompt": "",
+      "samplers": [
+        "penalties",
+        "dry",
+        "top_n_sigma",
+        "top_k",
+        "typ_p",
+        "top_p",
+        "min_p",
+        "xtc",
+        "temperature"
+      ],
+      "speculative.types": "none",
+      "timings_per_token": false,
+      "post_sampling_probs": false,
+      "backend_sampling": false,
+      "lora": []
+    },
+    "quantization": "IQ4_XS",
+    "model_meta": {
+      "vocab_type": 2,
+      "n_vocab": 248320,
+      "n_ctx": 8192,
+      "n_ctx_train": 1048576,
+      "n_embd": 2048,
+      "n_params": 56376690560,
+      "size": 32025533952,
+      "ftype": "IQ4_XS - 4.25 bpw"
+    }
+  },
+  "smoke": false,
+  "max_samples": 1000,
+  "specification": "specifications/otft_synthetic_org4_numpy.txt",
+  "split_manifest": "data/synthetic_org4/curve_split_manifest.json",
+  "status": "completed",
+  "total_samples": 1001,
+  "valid_samples": 953,
+  "best_score": -0.0009478416331244673,
+  "llm_calls_summary": {
+    "successful_requests": 1000,
+    "failed_attempts": 0,
+    "truncated_responses": 13,
+    "mean_latency_s": 29.723924000000036,
+    "mean_completion_tokens": 337.192,
+    "mean_prompt_tokens": 951.788
+  }
+}

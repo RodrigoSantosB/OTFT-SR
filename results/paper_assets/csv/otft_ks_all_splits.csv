@@ -1,0 +1,145 @@
+method,org,split,ks_D
+LLM-SR (initial run),Org1,train,0.081111
+LLM-SR (initial run),Org1,test_id,0.114286
+LLM-SR (initial run),Org1,test_ood,0.384444
+LLM-SR (initial run),Org2,train,0.073333
+LLM-SR (initial run),Org2,test_id,0.261667
+LLM-SR (initial run),Org2,test_ood,0.545714
+LLM-SR (initial run),Org3,train,0.111429
+LLM-SR (initial run),Org3,test_id,0.094815
+LLM-SR (initial run),Org3,test_ood,0.283333
+LLM-SR (initial run),Org4,train,0.241667
+LLM-SR (initial run),Org4,test_id,0.308000
+LLM-SR (initial run),Org4,test_ood,0.472778
+LLM-SR (Mistral-7B, no RAG),Org1,train,0.072222
+LLM-SR (Mistral-7B, no RAG),Org1,test_id,0.094286
+LLM-SR (Mistral-7B, no RAG),Org1,test_ood,0.342222
+LLM-SR (Mistral-7B, no RAG),Org2,train,0.076667
+LLM-SR (Mistral-7B, no RAG),Org2,test_id,0.288333
+LLM-SR (Mistral-7B, no RAG),Org2,test_ood,0.460000
+LLM-SR (Mistral-7B, no RAG),Org3,train,0.219048
+LLM-SR (Mistral-7B, no RAG),Org3,test_id,0.348148
+LLM-SR (Mistral-7B, no RAG),Org3,test_ood,0.516667
+LLM-SR (Mistral-7B, no RAG),Org4,train,0.131667
+LLM-SR (Mistral-7B, no RAG),Org4,test_id,0.181333
+LLM-SR (Mistral-7B, no RAG),Org4,test_ood,0.289444
+LLM-SR (Mistral-7B, RAG),Org1,train,0.096111
+LLM-SR (Mistral-7B, RAG),Org1,test_id,0.118095
+LLM-SR (Mistral-7B, RAG),Org1,test_ood,0.336667
+LLM-SR (Mistral-7B, RAG),Org2,train,0.086667
+LLM-SR (Mistral-7B, RAG),Org2,test_id,0.346667
+LLM-SR (Mistral-7B, RAG),Org2,test_ood,0.475238
+LLM-SR (Mistral-7B, RAG),Org3,train,0.141905
+LLM-SR (Mistral-7B, RAG),Org3,test_id,0.171111
+LLM-SR (Mistral-7B, RAG),Org3,test_ood,0.376667
+LLM-SR (Mistral-7B, RAG),Org4,train,0.223333
+LLM-SR (Mistral-7B, RAG),Org4,test_id,0.257333
+LLM-SR (Mistral-7B, RAG),Org4,test_ood,0.482222
+LLM-SR (Qwen4-35B-A3B, no RAG),Org1,train,0.084444
+LLM-SR (Qwen4-35B-A3B, no RAG),Org1,test_id,0.123810
+LLM-SR (Qwen4-35B-A3B, no RAG),Org1,test_ood,0.386667
+LLM-SR (Qwen4-35B-A3B, no RAG),Org2,train,0.047143
+LLM-SR (Qwen4-35B-A3B, no RAG),Org2,test_id,0.120000
+LLM-SR (Qwen4-35B-A3B, no RAG),Org2,test_ood,0.115238
+LLM-SR (Qwen4-35B-A3B, no RAG),Org3,train,0.107619
+LLM-SR (Qwen4-35B-A3B, no RAG),Org3,test_id,0.114815
+LLM-SR (Qwen4-35B-A3B, no RAG),Org3,test_ood,0.153333
+LLM-SR (Qwen4-35B-A3B, no RAG),Org4,train,0.068333
+LLM-SR (Qwen4-35B-A3B, no RAG),Org4,test_id,0.108000
+LLM-SR (Qwen4-35B-A3B, no RAG),Org4,test_ood,0.135556
+LLM-SR (Qwen4-35B-A3B, RAG),Org1,train,0.030556
+LLM-SR (Qwen4-35B-A3B, RAG),Org1,test_id,0.069524
+LLM-SR (Qwen4-35B-A3B, RAG),Org1,test_ood,0.112222
+LLM-SR (Qwen4-35B-A3B, RAG),Org2,train,0.076190
+LLM-SR (Qwen4-35B-A3B, RAG),Org2,test_id,0.238333
+LLM-SR (Qwen4-35B-A3B, RAG),Org2,test_ood,0.351429
+LLM-SR (Qwen4-35B-A3B, RAG),Org3,train,0.081905
+LLM-SR (Qwen4-35B-A3B, RAG),Org3,test_id,0.118519
+LLM-SR (Qwen4-35B-A3B, RAG),Org3,test_ood,0.253333
+LLM-SR (Qwen4-35B-A3B, RAG),Org4,train,0.085833
+LLM-SR (Qwen4-35B-A3B, RAG),Org4,test_id,0.136000
+LLM-SR (Qwen4-35B-A3B, RAG),Org4,test_ood,0.146667
+LLM-SR (Mistral-7B, 1K, no RAG),Org1,train,0.043333
+LLM-SR (Mistral-7B, 1K, no RAG),Org1,test_id,0.069524
+LLM-SR (Mistral-7B, 1K, no RAG),Org1,test_ood,0.085556
+LLM-SR (Mistral-7B, 1K, no RAG),Org2,train,0.074286
+LLM-SR (Mistral-7B, 1K, no RAG),Org2,test_id,0.361667
+LLM-SR (Mistral-7B, 1K, no RAG),Org2,test_ood,0.396190
+LLM-SR (Mistral-7B, 1K, no RAG),Org3,train,0.090476
+LLM-SR (Mistral-7B, 1K, no RAG),Org3,test_id,0.060000
+LLM-SR (Mistral-7B, 1K, no RAG),Org3,test_ood,0.318333
+LLM-SR (Mistral-7B, 1K, no RAG),Org4,train,0.115833
+LLM-SR (Mistral-7B, 1K, no RAG),Org4,test_id,0.156000
+LLM-SR (Mistral-7B, 1K, no RAG),Org4,test_ood,0.323333
+LLM-SR (Mistral-7B, 1K, RAG),Org1,train,0.086667
+LLM-SR (Mistral-7B, 1K, RAG),Org1,test_id,0.116190
+LLM-SR (Mistral-7B, 1K, RAG),Org1,test_ood,0.358889
+LLM-SR (Mistral-7B, 1K, RAG),Org2,train,0.063810
+LLM-SR (Mistral-7B, 1K, RAG),Org2,test_id,0.206667
+LLM-SR (Mistral-7B, 1K, RAG),Org2,test_ood,0.302857
+LLM-SR (Mistral-7B, 1K, RAG),Org3,train,0.138095
+LLM-SR (Mistral-7B, 1K, RAG),Org3,test_id,0.207407
+LLM-SR (Mistral-7B, 1K, RAG),Org3,test_ood,0.461667
+LLM-SR (Mistral-7B, 1K, RAG),Org4,train,0.103333
+LLM-SR (Mistral-7B, 1K, RAG),Org4,test_id,0.148000
+LLM-SR (Mistral-7B, 1K, RAG),Org4,test_ood,0.341111
+LLM-SR (Qwen4-35B-A3B, 1K, no RAG),Org1,train,0.045000
+LLM-SR (Qwen4-35B-A3B, 1K, no RAG),Org1,test_id,0.072381
+LLM-SR (Qwen4-35B-A3B, 1K, no RAG),Org1,test_ood,0.058889
+LLM-SR (Qwen4-35B-A3B, 1K, no RAG),Org2,train,0.045238
+LLM-SR (Qwen4-35B-A3B, 1K, no RAG),Org2,test_id,0.118333
+LLM-SR (Qwen4-35B-A3B, 1K, no RAG),Org2,test_ood,0.053333
+LLM-SR (Qwen4-35B-A3B, 1K, no RAG),Org3,train,0.058095
+LLM-SR (Qwen4-35B-A3B, 1K, no RAG),Org3,test_id,0.047407
+LLM-SR (Qwen4-35B-A3B, 1K, no RAG),Org3,test_ood,0.113333
+LLM-SR (Qwen4-35B-A3B, 1K, no RAG),Org4,train,0.057500
+LLM-SR (Qwen4-35B-A3B, 1K, no RAG),Org4,test_id,0.085333
+LLM-SR (Qwen4-35B-A3B, 1K, no RAG),Org4,test_ood,0.040000
+LLM-SR (Qwen4-35B-A3B, 1K, RAG),Org1,train,0.055556
+LLM-SR (Qwen4-35B-A3B, 1K, RAG),Org1,test_id,0.085714
+LLM-SR (Qwen4-35B-A3B, 1K, RAG),Org1,test_ood,0.055556
+LLM-SR (Qwen4-35B-A3B, 1K, RAG),Org2,train,0.040000
+LLM-SR (Qwen4-35B-A3B, 1K, RAG),Org2,test_id,0.101667
+LLM-SR (Qwen4-35B-A3B, 1K, RAG),Org2,test_ood,0.046667
+LLM-SR (Qwen4-35B-A3B, 1K, RAG),Org3,train,0.083810
+LLM-SR (Qwen4-35B-A3B, 1K, RAG),Org3,test_id,0.065185
+LLM-SR (Qwen4-35B-A3B, 1K, RAG),Org3,test_ood,0.083333
+LLM-SR (Qwen4-35B-A3B, 1K, RAG),Org4,train,0.080000
+LLM-SR (Qwen4-35B-A3B, 1K, RAG),Org4,test_id,0.129333
+LLM-SR (Qwen4-35B-A3B, 1K, RAG),Org4,test_ood,0.071667
+PySR,Org1,train,0.167222
+PySR,Org1,test_id,0.109524
+PySR,Org1,test_ood,0.456667
+PySR,Org2,train,0.138095
+PySR,Org2,test_id,0.516667
+PySR,Org2,test_ood,0.725714
+PySR,Org3,train,0.178095
+PySR,Org3,test_id,0.204444
+PySR,Org3,test_ood,0.265000
+PySR,Org4,train,0.244167
+PySR,Org4,test_id,0.378667
+PySR,Org4,test_ood,0.881111
+gplearn,Org1,train,0.432222
+gplearn,Org1,test_id,0.512381
+gplearn,Org1,test_ood,0.580000
+gplearn,Org2,train,0.683810
+gplearn,Org2,test_id,0.860000
+gplearn,Org2,test_ood,0.916190
+gplearn,Org3,train,0.493333
+gplearn,Org3,test_id,0.694815
+gplearn,Org3,test_ood,0.675000
+gplearn,Org4,train,0.635833
+gplearn,Org4,test_id,0.685333
+gplearn,Org4,test_ood,0.893333
+DEAP,Org1,train,0.717222
+DEAP,Org1,test_id,0.791429
+DEAP,Org1,test_ood,0.696667
+DEAP,Org2,train,0.691429
+DEAP,Org2,test_id,0.863333
+DEAP,Org2,test_ood,0.919048
+DEAP,Org3,train,0.304762
+DEAP,Org3,test_id,0.438519
+DEAP,Org3,test_ood,0.495000
+DEAP,Org4,train,0.632500
+DEAP,Org4,test_id,0.680000
+DEAP,Org4,test_ood,0.893333

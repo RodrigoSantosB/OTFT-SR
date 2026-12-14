@@ -1,0 +1,35 @@
+{
+  "problem_name": "stressstrain",
+  "query": "all:stress AND all:strain AND all:constitutive AND all:materials",
+  "cache_path": "~/.cache/llmsr/rag/stressstrain.json",
+  "passages": [
+    {
+      "paper_id": "2304.13897",
+      "title": "Physics-informed Data-driven Discovery of Constitutive Models with Application to Strain-Rate-sensitive Soft Materials",
+      "url": "https://arxiv.org/abs/2304.13897",
+      "text": "rials that exhibit complex deformation features (e.g., large deformations) by mitigating the requirement of an extensive experimental exploration to propose constitutive equations. One such class of materials is soft materials , whose mechanical response involves large deformation, nonlinear stress-strain behavior, and strain rate (or time)-dependence. The present study focuses on the constitutive modeling of soft materials (e.g., elastomers, hydrogels, and soft tissues) with a rate-sensitive response. The third stage in the evolution of constitutive modeling emerged with the popularity of machine learning (ML) tools in computer sciences. These \"black-box\" models create simple mappings between stress and deformation, and have been extensively applied in the past 30 years on many material classes including soft materials ( Wu et al. 1990 ; Ghaboussi et al. 1998 ; Lefik and Schrefler 2003 ; Jung and Ghaboussi 2006 ; Huang et al. 2020 ; Fuhg et al. 2021a ; Logarzo et al. 2021 ).",
+      "score": 0.08099573352357396
+    },
+    {
+      "paper_id": "2510.05704",
+      "title": "A finite element model for thermomechanical stress-strain fields in transversely isotropic strain-limiting materials",
+      "url": "https://arxiv.org/abs/2510.05704",
+      "text": "g the results from these two cases, we can conduct a comprehensive assessment of the thermoelastic behavior near the crack tip under both uniform and gradient-driven thermal loads. 6.2.1 Constant temperature Figure 6.2 : Temperature Profile, θ = 100 , a = 0.5 , b = 0.02 \\theta=100,a=0.5,b=0.02 In this example, a constant temperature ( θ = 100 ) (\\theta=100) boundary condition is provided at the bottom boundary. We observe a very slight change in the temperature (lowest = 99.60, highest =100) throughout the domain. Figure 6.3 : Stress and strain for b b variation, θ = 100 , a = 0.5 \\theta=100,a=0.5 Figure ( 6.3 ) illustrates the effect of the material parameter b b on the thermo-mechanical response of the material. A clear trend emerges from the data: as the value of b b increases, there is a corresponding moderate decrease in the peak stress and strain values observed near the crack tip.",
+      "score": 0.08067472732761063
+    },
+    {
+      "paper_id": "2607.13734",
+      "title": "Microscopic constitutive theory of stress overshoot, yielding, and strain hardening in amorphous materials",
+      "url": "https://arxiv.org/abs/2607.13734",
+      "text": "psilon)=\\frac{\\sqrt{3}}{4}n_{b}^{0}K\\left(\\frac{2(1+\\nu)}{\\sqrt{3}}\\varepsilon\\right)e^{-A\\frac{2(1+\\nu)}{\\sqrt{3}}\\varepsilon}\\left[2-A\\frac{2(1+\\nu)}{\\sqrt{3}}\\varepsilon\\right]. (12) Equation ( 12 ) naturally predicts an elastic instability, corresponding to the maximum of the stress–strain curve. Neglecting the viscous and strain-hardening contributions, the characteristic yield strain is estimated from the condition ∂ σ el / ∂ ε = 0 \\partial\\sigma_{\\mathrm{el}}/\\partial\\varepsilon=0 , which gives, to leading order, ε y ≃ 1 A . \\varepsilon_{y}\\simeq\\frac{1}{A}. The constitutive equation ( 10 ) recovers the correct limiting behavior of the material. In the small-strain limit, it reduces to linear elasticity, σ ≃ E ​ ε \\sigma\\simeq E\\varepsilon , whereas at large strain the elastic contribution vanishes and the response approaches the steady-state viscous stress, σ ≃ η ​ ε ˙ \\sigma\\simeq\\eta\\dot{\\varepsilon} , characteristic of plastic flow.",
+      "score": 0.07630069015077628
+    },
+    {
+      "paper_id": "2403.09280",
+      "title": "The elastic stored energy of initially strained, or stressed, materials: restrictions and third-order expansions",
+      "url": "https://arxiv.org/abs/2403.09280",
+      "text": "2 , 6 ] , and in manufactured solids, following thermal changes, fatigue, plasticity, etc. For such materials, allowing W W to depend only on 𝐅 \\mathbf{F} is no longer appropriate. One constitutive choice to model how an initial stress 𝝉 \\boldsymbol{\\tau} (the Cauchy stress tensor in the reference configuration) affects the elastic response of a material is to consider a strain energy function of the form W ⁡ ( 𝐅𝐅 1 ) W(\\mathbf{F}\\mathbf{F}_{1}) , where both 𝐅 \\mathbf{F} and 𝐅 1 \\mathbf{F}_{1} are elastic deformation gradients: 𝐅 1 \\mathbf{F}_{1} represents a deformation from a stress-free (possibly virtual) configuration to the configuration with stress 𝝉 \\boldsymbol{\\tau} , and 𝐅 \\mathbf{F} represents a further deformation from the stressed reference configuration to the current configuration. This method, adapted by Rodriguez et al. [ 31 ] from plasticity theory [ 5 , 21 ] , is called the multiplicative decomposition method (see [ 32 ] for a historical account).",
+      "score": 0.06526096132397964
+    }
+  ]
+}

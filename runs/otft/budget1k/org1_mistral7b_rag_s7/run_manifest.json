@@ -1,0 +1,239 @@
+{
+  "start_time": "2026-12-11T16:24:44-03:00",
+  "end_time": "2026-12-11T17:20:17-03:00",
+  "argv": [
+    "run_synthetic_experiment.py",
+    "--llm-backend",
+    "openai",
+    "--base-url",
+    "http://127.0.0.1:8080/v1",
+    "--model",
+    "mistral-7b-instruct-v0.3",
+    "--temperature",
+    "0.8",
+    "--top-p",
+    "0.9",
+    "--max-samples",
+    "1000",
+    "--seed",
+    "7",
+    "--use-rag",
+    "--log-directory",
+    "logs/budget1k/org1_mistral7b_rag_s7"
+  ],
+  "cwd": "OTFT-SR",
+  "config": {
+    "experience_buffer": {
+      "functions_per_prompt": 2,
+      "num_islands": 10,
+      "reset_period": 14400,
+      "cluster_sampling_temperature_init": 0.1,
+      "cluster_sampling_temperature_period": 30000
+    },
+    "num_samplers": 1,
+    "num_evaluators": 1,
+    "samples_per_prompt": 4,
+    "evaluate_timeout_seconds": 30,
+    "use_api": false,
+    "api_model": "gpt-3.5-turbo",
+    "use_rag": true,
+    "problem_name": "org1_otft_synthetic",
+    "rag_log_dir": "logs/budget1k/org1_mistral7b_rag_s7",
+    "rag_cache_dir": null,
+    "llm_backend": "openai",
+    "llm_base_url": "http://127.0.0.1:8080/v1",
+    "llm_model": "mistral-7b-instruct-v0.3",
+    "temperature": 0.8,
+    "top_p": 0.9,
+    "max_tokens": 512,
+    "seed": 7,
+    "disable_thinking": true
+  },
+  "host": {
+    "hostname": "rodrigo-Z590M-GAMING-X",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+    "cpu_model": "Intel(R) Core(TM) i7-10700K CPU @ 3.80GHz",
+    "cpu_count": 16,
+    "ram_gb": 30.46,
+    "gpus": [
+      {
+        "name": "NVIDIA GeForce RTX 4060",
+        "memory_total": "8188 MiB",
+        "driver_version": "595.112.07"
+      }
+    ]
+  },
+  "software": {
+    "python": "3.11.17",
+    "python_executable": ".venv/bin/python",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "sklearn": "1.9.1"
+  },
+  "repos": {
+    "LLM-SR": {
+      "path": "LLM-SR",
+      "commit": "5788c4029e85441191dd38fe946908c594749fc5",
+      "dirty": true,
+      "branch": "main"
+    },
+    "OTFT-SR": {
+      "path": "OTFT-SR",
+      "commit": "c0f9e74341729e543ad7883953800a12173b2496",
+      "dirty": true,
+      "branch": "main"
+    }
+  },
+  "llm_server": {
+    "base_url": "http://127.0.0.1:8080/v1",
+    "models": {
+      "models": [
+        {
+          "name": "mistral-7b-instruct-v0.3",
+          "model": "mistral-7b-instruct-v0.3",
+          "modified_at": "",
+          "size": "",
+          "digest": "",
+          "type": "model",
+          "description": "",
+          "tags": [
+            ""
+          ],
+          "capabilities": [
+            "completion"
+          ],
+          "parameters": "",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "",
+            "families": [
+              ""
+            ],
+            "parameter_size": "",
+            "quantization_level": ""
+          }
+        }
+      ],
+      "object": "list",
+      "data": [
+        {
+          "id": "mistral-7b-instruct-v0.3",
+          "aliases": [
+            "mistral-7b-instruct-v0.3"
+          ],
+          "tags": [],
+          "object": "model",
+          "architecture": {
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "created": 1797017084,
+          "owned_by": "llamacpp",
+          "meta": {
+            "vocab_type": 1,
+            "n_vocab": 32768,
+            "n_ctx": 4096,
+            "n_ctx_train": 32768,
+            "n_embd": 4096,
+            "n_params": 7248023552,
+            "size": 4372054016,
+            "ftype": "Q4_K - Medium"
+          }
+        }
+      ]
+    },
+    "model_path": "~/llm/models/Mistral-7B-Instruct-v0.3/Mistral-7B-Instruct-v0.3-Q4_K_M.gguf",
+    "model_file": "Mistral-7B-Instruct-v0.3-Q4_K_M.gguf",
+    "model_alias": "mistral-7b-instruct-v0.3",
+    "n_ctx": 4096,
+    "total_slots": 4,
+    "build_info": "b13077-9b2d8001a",
+    "chat_template_head": "{{ bos_token }}{% for message in messages %}{% if (message['role'] == 'user') != (loop.index0 % 2 == 0) %}{{ raise_exception('Conversation roles must alternate user/assistant/user/assistant/...') }}{%",
+    "server_default_params": {
+      "seed": 4294967295,
+      "temperature": 1.0,
+      "dynatemp_range": 0.0,
+      "dynatemp_exponent": 1.0,
+      "top_k": 20,
+      "top_p": 0.949999988079071,
+      "min_p": 0.0,
+      "top_n_sigma": -1.0,
+      "xtc_probability": 0.0,
+      "xtc_threshold": 0.10000000149011612,
+      "typical_p": 1.0,
+      "repeat_last_n": 64,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0,
+      "dry_multiplier": 0.0,
+      "dry_base": 1.75,
+      "dry_allowed_length": 2,
+      "dry_penalty_last_n": 64,
+      "mirostat": 0,
+      "mirostat_tau": 5.0,
+      "mirostat_eta": 0.10000000149011612,
+      "adaptive_target": -1.0,
+      "adaptive_decay": 0.8999999761581421,
+      "max_tokens": -1,
+      "n_predict": -1,
+      "n_keep": 0,
+      "n_discard": 0,
+      "ignore_eos": false,
+      "stream": false,
+      "n_probs": 0,
+      "min_keep": 0,
+      "chat_format": "Content-only",
+      "reasoning_format": "none",
+      "reasoning_in_content": false,
+      "generation_prompt": "",
+      "samplers": [
+        "penalties",
+        "dry",
+        "top_n_sigma",
+        "top_k",
+        "typ_p",
+        "top_p",
+        "min_p",
+        "xtc",
+        "temperature"
+      ],
+      "speculative.types": "none",
+      "timings_per_token": false,
+      "post_sampling_probs": false,
+      "backend_sampling": false,
+      "lora": []
+    },
+    "quantization": "Q4_K_M",
+    "model_meta": {
+      "vocab_type": 1,
+      "n_vocab": 32768,
+      "n_ctx": 4096,
+      "n_ctx_train": 32768,
+      "n_embd": 4096,
+      "n_params": 7248023552,
+      "size": 4372054016,
+      "ftype": "Q4_K - Medium"
+    }
+  },
+  "smoke": false,
+  "max_samples": 1000,
+  "specification": "specifications/otft_synthetic_numpy.txt",
+  "split_manifest": "data/synthetic_org1/curve_split_manifest.json",
+  "status": "completed",
+  "total_samples": 1001,
+  "valid_samples": 691,
+  "best_score": -0.01746009823224701,
+  "llm_calls_summary": {
+    "successful_requests": 1000,
+    "failed_attempts": 0,
+    "truncated_responses": 111,
+    "mean_latency_s": 10.713693000000003,
+    "mean_completion_tokens": 381.928,
+    "mean_prompt_tokens": 2153.404
+  }
+}

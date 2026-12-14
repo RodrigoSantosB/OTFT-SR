@@ -1,0 +1,35 @@
+{
+  "problem_name": "otft",
+  "query": "(all:\"organic thin-film transistor\" OR all:\"organic thin-film transistors\" OR all:\"organic field-effect transistors\") AND all:model",
+  "cache_path": "~/.cache/llmsr/rag/otft.json",
+  "passages": [
+    {
+      "paper_id": "9802133",
+      "title": "Theory of the field-effect mobility in amorphous organic transistors",
+      "url": "https://arxiv.org/abs/9802133",
+      "text": "The field-effect mobility in an organic thin-film transistor is studied theoretically. From a percolation model of hopping between localized states and a transistor model an analytic expression for the field-effect mobility is obtained. The theory is applied to describe the experiments by Brown et al. [Synth. Met. 88, 37 (1997)] on solution-processed amorphous organic transistors, made from a polymer (polythienylene vinylene) and from a small molecule (pentacene). Good agreement is obtained, both with respect to the gate-voltage and the temperature dependence of the mobility.",
+      "score": 0.17006323438964965
+    },
+    {
+      "paper_id": "0703497",
+      "title": "Concentration-dependent mobility in organic field-effect transistors probed by infrared spectromicroscopy of the charge density profile",
+      "url": "https://arxiv.org/abs/0703497",
+      "text": "We show that infrared imaging of the charge density profile in organic field-effect transistors (FETs) can probe transport characteristics which are difficult to access by conventional contact-based measurements. Specifically, we carry out experiments and modeling of infrared spectromicroscopy of poly(3-hexylthiophene) (P3HT) FETs in which charge injection is affected by a relatively low resistance of the gate insulators. We conclude that the mobility of P3HT has a power-law density dependence, which is consistent with the activated transport in disorder-induced tails of the density of states.",
+      "score": 0.1035503778460991
+    },
+    {
+      "paper_id": "1812.08800",
+      "title": "Critical Evaluation of Organic Thin-Film Transistor Models",
+      "url": "https://arxiv.org/abs/1812.08800",
+      "text": "glio, A.; Lugli, P. Modeling of Short-Channel Effects in Organic Thin-Film Transistors. IEEE Transactions on Electron Devices 2008 , 55 , 2561–2567. doi: 10.1109/TED.2008.2003022 . [8] Marinov, O.; Deen, M.J.; Zschieschang, U.; Klauk, H. Organic Thin-Film Transistors: Part I—Compact DC Modeling. IEEE Transactions on Electron Devices 2009 , 56 , 2952–2961. doi: 10.1109/TED.2009.2033308 . [9] Di Pietro, R.; Venkateshvaran, D.; Klug, A.; List-Kratochvil, E.J.W.; Facchetti, A.; Sirringhaus, H.; Neher, D. Simultaneous extraction of charge density dependent mobility and variable contact resistance from thin film transistors. Applied Physics Letters 2014 , 104 , 193501. doi: 10.1063/1.4876057 . [10] Natali, D.; Caironi, M. Charge injection in solution-processed organic field-effect transistors: physics, models and characterization methods. Advanced Materials (Deerfield Beach, Fla.) 2012 , 24 , 1357–1387. doi: 10.1002/adma.201104206 . [11] Wang, S.D.; Yan, Y.; Tsukagoshi, K.",
+      "score": 0.10333712613329243
+    },
+    {
+      "paper_id": "0902.4721",
+      "title": "Frequency-dependent complex conductivity of an organic thin-film transistor",
+      "url": "https://arxiv.org/abs/0902.4721",
+      "text": "[0902.4721] Frequency-dependent complex conductivity of an organic thin-film transistor Skip to main content Search Search arXiv Press Enter to search · Advanced search Condensed Matter > Materials Science arXiv:0902.4721 (cond-mat) [Submitted on 26 Feb 2009 ( v1 ), last revised 18 May 2009 (this version, v3)] Title: Frequency-dependent complex conductivity of an organic thin-film transistor Authors: Daniel R. Lenski , Adrian Southard , Michael S. Fuhrer View a PDF of the paper titled Frequency-dependent complex conductivity of an organic thin-film transistor, by Daniel R. Lenski and 2 other authors View PDF Abstract: We measure the complex impedance between source/drain electrodes and the gate electrode of a pentacene thin-film transistor (TFT) at frequencies 50 Hz < omega/2pi < 20 kHz. Modeling the TFT as a distributed RC network (RC transmission line), we find that the data cannot be explained by a model including only a real, frequency-independent sheet conductivity.",
+      "score": 0.10005615042873325
+    }
+  ]
+}
